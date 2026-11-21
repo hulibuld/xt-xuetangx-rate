@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "xt-rate (XuetangX / Yuketang 5x)",
+  "version": "1.0.0",
+  "description": "学堂在线 XtPlayer / 雨课堂任意倍速：压制播放器每秒回写，并同步心跳 sp 字段。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.xuetangx.com/learn/*",
+        "https://*.yuketang.cn/*",
+        "https://*.xuetangx.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "main-world.js"
+      ],
+      "matches": [
+        "https://www.xuetangx.com/*",
+        "https://*.yuketang.cn/*",
+        "https://*.xuetangx.com/*"
+      ]
+    }
+  ]
+}

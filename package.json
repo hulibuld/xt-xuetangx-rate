@@ -1,0 +1,22 @@
+{
+  "name": "xt-xuetangx-rate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "学堂在线(XtPlayer) / 雨课堂任意倍速注入：压制播放器每秒回写 playbackRate，并同步心跳上报的 sp 字段",
+  "keywords": [
+    "xuetangx",
+    "yuketang",
+    "playbackRate",
+    "userscript",
+    "chrome-extension"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check src/xt-rate-core.js && node --check extension/content.js && node -e \"JSON.parse(require('fs').readFileSync('extension/manifest.json','utf8'));console.log('manifest OK')\""
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
