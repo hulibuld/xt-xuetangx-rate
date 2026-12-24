@@ -10,7 +10,7 @@
     "userscript",
     "chrome-extension"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
